@@ -25,7 +25,8 @@
     "cost": 4,
     "price": 7,
     "margin": 3,
-    "effect": ""
+    "effect": "",
+    "sense": "听觉"
   },
   {
     "id": 1,
@@ -47,7 +48,8 @@
     "cost": 3,
     "price": 5,
     "margin": 2,
-    "effect": ""
+    "effect": "",
+    "sense": "嗅觉"
   },
   {
     "id": 2,
@@ -69,7 +71,8 @@
     "cost": 5,
     "price": 9,
     "margin": 4,
-    "effect": ""
+    "effect": "",
+    "sense": "视觉"
   },
   {
     "id": 3,
@@ -97,7 +100,8 @@
     "cost": 6,
     "price": 10,
     "margin": 4,
-    "effect": ""
+    "effect": "",
+    "sense": "嗅觉"
   },
   {
     "id": 4,
@@ -125,7 +129,8 @@
     "cost": 8,
     "price": 13,
     "margin": 5,
-    "effect": ""
+    "effect": "",
+    "sense": "视觉"
   },
   {
     "id": 5,
@@ -159,7 +164,8 @@
     "cost": 10,
     "price": 18,
     "margin": 8,
-    "effect": ""
+    "effect": "",
+    "sense": "视觉"
   },
   {
     "id": 6,
@@ -181,7 +187,8 @@
     "cost": 3,
     "price": 15,
     "margin": 12,
-    "effect": "睡眠恢复+50%"
+    "effect": "睡眠恢复+50%",
+    "sense": "嗅觉"
   },
   {
     "id": 7,
@@ -209,7 +216,8 @@
     "cost": 4,
     "price": 15,
     "margin": 11,
-    "effect": "心情+30"
+    "effect": "心情+30",
+    "sense": "触觉"
   },
   {
     "id": 8,
@@ -237,7 +245,8 @@
     "cost": 9,
     "price": 20,
     "margin": 11,
-    "effect": "健康+20"
+    "effect": "健康+20",
+    "sense": "嗅觉"
   },
   {
     "id": 9,
@@ -259,7 +268,8 @@
     "cost": 8,
     "price": 15,
     "margin": 7,
-    "effect": "体力+20"
+    "effect": "体力+20",
+    "sense": "嗅觉"
   },
   {
     "id": 10,
@@ -287,7 +297,8 @@
     "cost": 8,
     "price": 20,
     "margin": 12,
-    "effect": "3小时效率+30%"
+    "effect": "3小时效率+30%",
+    "sense": "听觉"
   },
   {
     "id": 11,
@@ -315,7 +326,8 @@
     "cost": 8,
     "price": 18,
     "margin": 10,
-    "effect": "4小时饱腹消耗减半"
+    "effect": "4小时饱腹消耗减半",
+    "sense": "触觉"
   },
   {
     "id": 12,
@@ -331,7 +343,8 @@
     "cost": 3,
     "price": 15,
     "margin": 12,
-    "effect": "安全感+20"
+    "effect": "安全感+20",
+    "sense": "嗅觉"
   },
   {
     "id": 13,
@@ -353,7 +366,8 @@
     "cost": 6,
     "price": 18,
     "margin": 12,
-    "effect": "3小时步速+20%"
+    "effect": "3小时步速+20%",
+    "sense": "触觉"
   },
   {
     "id": 14,
@@ -381,7 +395,8 @@
     "cost": 9,
     "price": 25,
     "margin": 16,
-    "effect": "3小时经验+30%"
+    "effect": "3小时经验+30%",
+    "sense": "视觉"
   },
   {
     "id": 15,
@@ -403,6 +418,7 @@
     "cost": 6,
     "price": 10,
     "margin": 4,
-    "effect": "心情随机±15"
+    "effect": "心情随机±15",
+    "sense": "嗅觉"
   }
 ]
